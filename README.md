@@ -1,4 +1,4 @@
-```md
+
 # 👋 Hey there! I'm Haritha Mihidum
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=650&lines=Software+Developer;Building+clean+web+and+mobile+experiences;Open+to+collaboration)
